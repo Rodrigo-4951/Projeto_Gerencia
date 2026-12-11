@@ -15,5 +15,52 @@
             </p>
         </div>
     </header>
+    
+    <main>
+        <section class="filtro">
+            <div class="campo">
+                <label for="campo-busca">Buscar Tema</label>
+                <input id="campo-busca" type="search" placeholder="Digite o tema desejado ...">
+            </div>
+            <div class="campo">
+                <label for="filtro-area">Filtrar por Categoria</label>
+                <select id="filtro-area">
+                    <option value="todos">Todas as Categorias</option>
+                    <option value="aventura">Aventura</option>
+                    <option value="criativo">Criativo</option>
+                    <option value="sobrevivencia">Sobrevivência</option>
+                </select>
+            </div>
+        </section>
+
+        <p id="mensagem" class="mensagem" role="status">
+            Explore os modos de jogo disponíveis.
+        </p>
+
+                <section id="lista-temas" class="modos" aria-label="Lista de modos de jogo">
+            <article class="card-curso" data-area="aventura">
+                <h2>Modo Aventura</h2>
+                <p class="descricao">Informações sobre o modo aventura.</p>
+                <button class="botao botao--principal" type="button" data-acao="detalhes">Ver detalhes</button>
+                <p class="detalhes-ocultos"></p>
+            </article>
+        
+
+            <article class="card-curso" data-area="criativo">
+                <h2>Modo Criativo</h2>
+                <p class="descricao">Informações sobre o modo criativo.</p>
+                <button class="botao botao--principal" type="button" data-acao="detalhes">Ver detalhes</button>
+                <p class="detalhes-ocultos"></p>
+            </article>
+
+
+            <article class="card-curso" data-area="sobrevivencia">
+                <h2>Modo Sobrevivência</h2>
+                <p class="descricao">Informações sobre o modo de sobrevivência.</p>
+                <button class="botao botao--principal" type="button" data-acao="detalhes">Ver detalhes</button>
+                <p class="detalhes-ocultos"></p>
+            </article>
+        </section>
+    </main>
 </body>
 </html>
