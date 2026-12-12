@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;;
+}
+
+header{
+  text-align: center;  
+  color: #ffaa01;
+  height: 15vh;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  font-size: large;
+}
+
+    
+body {
+      min-height: 100vh;
+      background-image: url("katana.png");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+}
+
+.jogos {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    padding: 35px 18px;
+}
+
+.jogo {
+    display: flex;
+    flex-direction: column;   /* título em cima, imagem embaixo */
+    align-items: center;      /* centraliza um em relação ao outro */
+    gap: 18px;
+    color: #ffaa01;
+}
+
+.jogo img {
+    width: 250px;
+    height: auto;
+}
+
+.jogo:nth-child(2) {
+    transform: translateY(-60px); /* aumente ou diminua o valor para ajustar */
+}
