@@ -28,3 +28,49 @@ header > * {
 h1 {
     color: rgb(41, 41, 41);
 }
+
+
+main {
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+}
+
+.Pagina {
+    height: 70vh;
+    overflow-y: auto;
+}
+
+#topicos {
+    display: flex;
+    list-style-type: none;
+    padding: 4px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 30px;
+}
+
+a {
+    text-decoration: none;
+}
+
+#topicos li {
+    padding: 10px;
+    background-color: rgb(201, 201, 201);
+    border-radius: 10px;
+}
+
+#topicos a {
+    color: white;
+}
+
+.topicos .selecionado {
+    background-color: white;
+    border: 2px solid rgb(201, 201, 201);
+    color: rgb(201, 201, 201);
+}
+
+.oculto {
+    display: none;
+}
