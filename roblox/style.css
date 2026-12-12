@@ -59,18 +59,97 @@ a {
     padding: 10px;
     background-color: rgb(201, 201, 201);
     border-radius: 10px;
+    transition: all 0.3s ease;
 }
 
 #topicos a {
     color: white;
 }
 
-.topicos .selecionado {
-    background-color: white;
-    border: 2px solid rgb(201, 201, 201);
-    color: rgb(201, 201, 201);
+#topicos li:hover {
+    background-color: rgb(150, 150, 150);
+    font-size: 20px;
+}
+
+#topicos .selecionado {
+    border: 2px solid rgb(0, 0, 0);
 }
 
 .oculto {
     display: none;
+}
+
+h2 {
+    text-align: center;
+}
+
+#principal {
+    padding: 10px;
+}
+
+#principal > * {
+    font-size: large;
+    line-height: 30px;
+    text-indent: 30px;
+}
+
+#principal a {
+    color: green;
+    background-color: rgb(226, 247, 226);
+    transition: all 0.3s ease;
+}
+
+#principal a:hover {
+    color: rgb(79, 168, 79);
+    text-decoration: underline dashed;
+}
+
+dt {
+    font-weight: bold;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
+
+.Alternativas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    width: fit-content;
+    justify-content: center;
+    align-items: center;
+    place-items: center;
+}
+
+.Alternativas > input[type="radio"] {
+    cursor: pointer;
+    appearance: none;
+    width: 15px;
+    height: 15px;
+    border: 2px solid #475569;
+    border-radius: 50%;
+    display: grid;
+    place-content: center;
+    background: transparent;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.Alternativas > input[type="radio"]:checked {
+    background-color: red;
+    border-color: black;
+}
+
+button[type="submit"] {
+    margin: 10px;
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 20px;
+    color: white;
+    background: linear-gradient(rgb(27, 27, 27), rgb(204, 204, 204));
 }
