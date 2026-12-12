@@ -153,3 +153,42 @@ button[type="submit"] {
     color: white;
     background: linear-gradient(rgb(27, 27, 27), rgb(204, 204, 204));
 }
+
+footer {
+    display: flex;
+    padding: 5px;
+    border-top: 2px solid rgb(41, 41, 41);
+    gap: 20px;
+    flex-direction: row;
+    justify-content: center;
+}
+
+footer ul {
+    list-style-type: none;
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    flex: 1;
+}
+
+footer li {
+    color: white;
+    background: linear-gradient(rgb(27, 27, 27), rgb(204, 204, 204));
+    padding: 10px;
+    border-radius: 10px;
+    margin: auto;
+    text-align: center;
+}
+
+footer a {
+    color: white;
+}
+
+footer #Referencias li {
+    cursor: pointer;
+    transition: all 1s ease;
+}
+
+footer #Referencias li:hover {
+    transform: translateY(-10px) scale(1.1);
+}
