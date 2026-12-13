@@ -17,7 +17,7 @@ header{
     
 body {
       min-height: 100vh;
-      background-image: url("katana.png");
+      background-image: url("imagens/katana.png");
       background-size: cover;
       background-position: center;
       background-repeat: no-repeat;
@@ -46,4 +46,31 @@ body {
 
 .jogo:nth-child(2) {
     transform: translateY(-60px); /* aumente ou diminua o valor para ajustar */
+}
+
+footer {
+    text-align: center;
+    color: #ffaa01;
+    padding: 20px;
+    margin-top: 140px;
+}
+
+#btn-musica {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+    border: 2px solid #ffaa01;
+    border-radius: 50%;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: #ffaa01;
+    font-size: 22px;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+#btn-musica:hover {
+    transform: scale(1.1);
+    background-color: rgba(255, 170, 1, 0.3);
 }
