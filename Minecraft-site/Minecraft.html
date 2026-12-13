@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minecraft</title>
+    <link rel="stylesheet" href="mine.css">
+</head>
+<body>
+    <header class="topo">
+        <div class="container">
+            <p class="identificacao">Minecraft</p>
+            <h1 id="titulo-principal">Um jogo Casual e Tranquilo</h1>
+            <p id="subtitulo">
+                Explore, construa, sobreviva e liberte sua imaginação.
+            </p>
+        </div>
+    </header>
+    
+    <main>
+        <section class="filtro">
+            <div class="campo">
+                <label for="campo-busca">Buscar Tema</label>
+                <input id="campo-busca" type="search" placeholder="Digite o tema desejado ...">
+            </div>
+            <div class="campo">
+                <label for="filtro-area">Filtrar por Categoria</label>
+                <select id="filtro-area">
+                    <option value="todos">Todas as Categorias</option>
+                    <option value="aventura">Aventura</option>
+                    <option value="criativo">Criativo</option>
+                    <option value="sobrevivencia">Sobrevivência</option>
+                </select>
+            </div>
+            <button id="btn-limpar" class="botao" role="status">Limpar Filtros</button>
+        </section>
+
+        <p id="mensagem" class="mensagem" role="status">
+            Explore os modos de jogo disponíveis.
+        </p>
+
+        <section id="lista-temas" class="modos" aria-label="Lista de modos de jogo">
+            <article class="card-tema" data-area="aventura">
+                <h2>Modo Aventura</h2>
+                <p class="descricao">Explore mapas criados por outros jogadores, complete desafios e descubra histórias. Nesse modo, a exploração é o principal objetivo.</p>
+                <button class="botao botao--principal" type="button" data-acao="detalhes">Ver detalhes</button>
+                <p class="detalhes-ocultos oculto">
+                    Nesse modo, os jogadores exploram mapas personalizados,
+                    resolvem desafios e seguem histórias criadas por outros
+                    jogadores. É ideal para quem gosta de exploração e missões!</p>
+            </article>
+        
+
+            <article class="card-tema" data-area="criativo">
+                <h2>Modo Criativo</h2>
+                <p class="descricao">Use sua imaginação para construir o que quiser! Tenha recursos ilimitados, voe livremente e crie construções incríveis.</p>
+                <button class="botao botao--principal" type="button" data-acao="detalhes">Ver detalhes</button>
+                <p class="detalhes-ocultos oculto">
+                        O jogador tem acesso a recursos ilimitados, pode voar
+                        e construir livremente. Não precisa se preocupar com
+                    fome ou monstros. É perfeito para soltar a criatividade!
+                </p>
+            </article>
+
+
+            <article class="card-tema" data-area="sobrevivencia">
+                <h2>Modo Sobrevivência</h2>
+                <p class="descricao">Colete recursos, construa abrigos, enfrente criaturas e cuide da sua sobrevivência em um mundo cheio de desafios.</p>
+                <button class="botao botao--principal" type="button" data-acao="detalhes">Ver detalhes</button>
+                <p class="detalhes-ocultos oculto">
+                        O jogador precisa coletar materiais, fabricar ferramentas,
+                        construir abrigos e enfrentar criaturas. Também precisa
+                        cuidar da fome e explorar o mundo para conseguir recursos.
+                </p>
+            </article>
+        </section>
+
+        <footer class="rodape">
+            Projeto de Gerência de Configuração de Mudanças - Alunos: José Miguel, Pedro Cartaxo e Rodrigo Cardoso.
+        </footer>
+    </main>
+
+    <script src="mine.js"></script>
+</body>
+</html>
