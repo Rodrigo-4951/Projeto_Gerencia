@@ -120,7 +120,7 @@ main {
     gap: 25px;
 }
 
-.card-curso {
+.card-tema {
     background-color: #eee0bd;
     border: 5px solid #79532f;
     padding: 25px;
@@ -130,12 +130,12 @@ main {
     position: relative;
 }
 
-.card-curso:hover {
+.card-tema:hover {
     transform: translateY(-7px);
     box-shadow: 8px 12px #00000040;
 }
 
-.card-curso h2 {
+.card-tema h2 {
     background-color: #548c36;
     color: white;
     padding: 15px 10px;
@@ -145,7 +145,7 @@ main {
     border-bottom: 5px solid #355b25;
 }
 
-.card-curso p.descricao {
+.card-tema p.descricao {
     font-size: 16px;
     line-height: 1.6;
     margin-bottom: 20px;
