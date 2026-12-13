@@ -1,0 +1,399 @@
+body {
+    margin: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+}
+
+.temaclaro header {
+    background-color: white;
+    color: black;
+    border-bottom: 2px solid rgb(41, 41, 41);
+}
+
+.temaclaro h1 {
+    color: rgb(41, 41, 41);
+}
+
+.temaclaro #topicos li {
+    background-color: rgb(179, 179, 179);
+}
+
+.temaclaro #topicos li:hover {
+    background-color: rgb(150, 150, 150);
+}
+
+.temaclaro #topicos a {
+    color: white;
+}
+
+.temaclaro #topicos .selecionado {
+    border: 2px solid rgb(0, 0, 0);
+}
+
+.temaclaro #principal a {
+    color: green;
+    background-color: rgb(226, 247, 226);
+}
+
+.temaclaro #principal a:hover {
+    color: rgb(79, 168, 79);
+}
+
+.temaclaro .Alternativas > input[type="radio"] {
+    border: 2px solid #475569;
+}
+
+.temaclaro .Alternativas > input[type="radio"]:checked {
+    background-color: red;
+    border-color: black;
+}
+
+
+.temaclaro footer {
+    border-top: 2px solid rgb(41, 50, 71);
+}
+
+:root.temaescuro {
+  scrollbar-color: #4f46e5 #1e1b4b;
+}
+
+.temaescuro header {
+    background-color: rgb(6, 13, 26);
+    color: white;
+    border-bottom: 2px solid #4f46e5;
+}
+
+.temaescuro main {
+    background-color: rgb(34, 37, 80);
+}
+
+.temaescuro .Pagina {
+    background-color: rgb(34, 37, 80);
+}
+
+.temaescuro h1 {
+    color: rgb(255, 255, 255);
+}
+
+.temaescuro #topicos li {
+    background-color: rgb(194, 194, 194);
+}
+
+.temaescuro #topicos li:hover {
+    background-color: rgb(138, 138, 138);
+}
+
+.temaescuro #topicos a {
+    color: rgb(0, 0, 0);
+}
+
+.temaescuro #topicos .selecionado {
+    border: 2px solid rgb(255, 255, 255);
+}
+
+.temaescuro #principal *:not(.Certo, .Errado) {
+    color: white
+}
+
+.temaescuro #principal a {
+    color: green;
+    background-color: rgb(226, 247, 226);
+}
+
+.temaescuro #principal a:hover {
+    color: rgb(79, 168, 79);
+}
+
+.temaescuro .Alternativas > input[type="radio"] {
+    border: 2px solid #8997ac;
+}
+
+.temaescuro .Alternativas > input[type="radio"]:checked {
+    background-color: red;
+    border-color: rgb(255, 255, 255);
+}
+
+.temaescuro footer {
+    color: white;
+    background-color: #1e1b4b;
+    border-top: 2px solid #281dbe;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+}
+
+#Titulo {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+header > * {
+    margin: 0;
+}
+
+
+main {
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+}
+
+.Pagina {
+    height: 70vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+    scroll-margin-left: 24px;
+}
+
+#topicos {
+    display: flex;
+    list-style-type: none;
+    padding: 4px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 30px;
+}
+
+a {
+    text-decoration: none;
+}
+
+#topicos li {
+    padding: 10px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+#topicos li:hover {
+    font-size: 20px;
+}
+
+.oculto {
+    display: none;
+}
+
+h2 {
+    text-align: center;
+}
+
+#principal {
+    padding: 10px;
+}
+
+#principal > * {
+    font-size: large;
+    line-height: 30px;
+    text-indent: 30px;
+}
+
+#principal *:not(button) {
+    animation: iniciar linear both,
+    terminar linear forwards;
+    animation-timeline: view(), view();
+    animation-range: 
+    entry 0% entry 40%,
+    exit 60% exit 100%;
+}
+
+#principal a {
+    transition: all 0.3s ease;
+}
+
+#principal a:hover {
+    text-decoration: underline dashed;
+}
+
+dt {
+    font-weight: bold;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
+
+.Alternativas {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 1px;
+    justify-content: space-between;
+    align-items: center;
+    place-items: center;
+}
+
+.Alternativas span {
+    justify-self: start;
+    text-align: start;
+}
+
+.Alternativas > input[type="radio"] {
+    cursor: pointer;
+    appearance: none;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    display: grid;
+    place-content: center;
+    background: transparent;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.Alternativas > .Errado {
+    color: red;
+}
+
+.Alternativas > .Certo {
+    color: lime;
+}
+
+button[type="submit"] {
+    margin: 10px;
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 20px;
+    color: white;
+    background: linear-gradient(135deg, rgb(27, 27, 27), rgb(136, 136, 136), rgb(27, 27, 27), rgb(136, 136, 136));
+    background-size: 300% 300%;
+    animation: reflexo 5s linear infinite;
+}
+
+footer {
+    display: flex;
+    padding: 5px;
+    gap: 20px;
+    flex-direction: row;
+    justify-content: center;
+}
+
+footer ul {
+    list-style-type: none;
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    flex: 1;
+}
+
+footer li, #btn-tema {
+    color: white;
+    background: linear-gradient(135deg, rgb(27, 27, 27), rgb(136, 136, 136), rgb(27, 27, 27), rgb(136, 136, 136));
+    background-size: 300% 300%;
+    animation: reflexo 5s linear infinite;
+    padding: 10px;
+    border-radius: 10px;
+    margin: auto;
+    text-align: center;
+}
+
+footer a {
+    color: white;
+}
+
+footer #Referencias li {
+    cursor: pointer;
+    transition: all 1s ease;
+}
+
+footer #Referencias li:hover {
+    transform: translateY(-10px) scale(1.1);
+}
+
+@media (max-width: 650px) {
+    .temaclaro #lateral {
+        border-bottom: 2px solid rgb(41, 41, 41);
+    }
+
+    .escuro #lateral {
+        border-bottom: 2px solid #4f46e5;
+    }
+
+    main {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #lateral {
+        overflow-y: none;
+        overflow-x: visible;
+        width: 100%;
+        height: min-content;
+    }
+
+    #principal {
+        margin: 5px;
+        padding: 2px;
+    }
+
+    #topicos {
+        flex-direction: row;
+        align-items: center;
+        justify-content: flex-start;
+        width: max-content;
+    }
+
+    #topicos > * {
+        flex-shrink: 0; 
+    }
+
+    footer {
+        flex-direction: column;
+    }
+
+    footer ul {
+        padding-left: 2px;
+        padding-right: 2px;
+    }
+
+    footer li {
+        padding-left: 2vw;
+        padding-right: 2vw;
+        font-size: 4vw;
+    }
+}
+
+@keyframes reflexo {
+    0% {
+    background-position: 0% 0%;
+    }
+
+    100% {
+        background-position: 100% 100%;
+    }
+}
+
+@keyframes iniciar {
+    from {
+        opacity: 0%;
+        transform: translate(20vw, 0px);
+    }
+
+    to {
+        opacity: 100%;
+        transform: translate(0px, 0px);
+    }
+}
+
+@keyframes terminar {
+    from {
+        opacity: 100%;
+        transform: translate(0px, 0px);
+    }
+
+    to {
+        opacity: 0%;
+        transform: translate(20vw, 0px);
+    }
+}
