@@ -188,6 +188,21 @@ main {
     line-height: 1.5;
 }
 
+.rodape {
+    margin-top: 40px;
+    padding: 22px 20px;
+    background: #387c28;
+    color: #f1f1d5;
+    text-align: center;
+    font-size: 15px;
+    font-weight: bold;
+    line-height: 1.6;
+    border: 5px solid #79532f;
+    border-top: 8px solid #35541e;
+    box-shadow: 6px 6px #00000035;
+    text-shadow: 2px 2px #24451d;
+}
+
 @media (max-width: 600px) {
     #titulo-principal {
         font-size: 30px;
