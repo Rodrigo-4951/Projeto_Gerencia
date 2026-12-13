@@ -1,4 +1,35 @@
 body{
     background-color: #0A1428;
+}
+
+header{
+  text-align: center;  
+  color: #F0E6D2;
+  height: 15vh;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  font-size: large;
+}
+
+.bloco {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 40px 60px;
     color: #F0E6D2;
+}
+
+.bloco:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+.texto {
+    flex: 1;
+}
+
+.bloco img {
+    width: 45%;
+    height: auto;
 }
