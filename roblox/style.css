@@ -39,6 +39,7 @@ main {
 .Pagina {
     height: 70vh;
     overflow-y: auto;
+    overflow-x: hidden;
 }
 
 #topicos {
@@ -58,7 +59,7 @@ a {
 
 #topicos li {
     padding: 10px;
-    background-color: rgb(201, 201, 201);
+    background-color: rgb(179, 179, 179);
     border-radius: 10px;
     transition: all 0.3s ease;
 }
@@ -92,6 +93,15 @@ h2 {
     font-size: large;
     line-height: 30px;
     text-indent: 30px;
+}
+
+#principal * {
+    animation: iniciar linear both,
+    terminar linear forwards;
+    animation-timeline: view(), view();
+    animation-range: 
+    entry 0% entry 40%,
+    exit 60% exit 100%;
 }
 
 #principal a {
@@ -152,7 +162,9 @@ button[type="submit"] {
     border-radius: 10px;
     font-size: 20px;
     color: white;
-    background: linear-gradient(rgb(27, 27, 27), rgb(204, 204, 204));
+    background: linear-gradient(135deg, rgb(27, 27, 27), rgb(136, 136, 136), rgb(27, 27, 27), rgb(136, 136, 136));
+    background-size: 300% 300%;
+    animation: reflexo 5s linear infinite;
 }
 
 footer {
@@ -172,9 +184,11 @@ footer ul {
     flex: 1;
 }
 
-footer li {
+footer li, #btn-tema {
     color: white;
-    background: linear-gradient(rgb(27, 27, 27), rgb(204, 204, 204));
+    background: linear-gradient(135deg, rgb(27, 27, 27), rgb(136, 136, 136), rgb(27, 27, 27), rgb(136, 136, 136));
+    background-size: 300% 300%;
+    animation: reflexo 5s linear infinite;
     padding: 10px;
     border-radius: 10px;
     margin: auto;
@@ -237,5 +251,39 @@ footer #Referencias li:hover {
         padding-left: 2vw;
         padding-right: 2vw;
         font-size: 4vw;
+    }
+}
+
+@keyframes reflexo {
+    0% {
+    background-position: 0% 0%;
+    }
+
+    100% {
+        background-position: 100% 100%;
+    }
+}
+
+@keyframes iniciar {
+    from {
+        opacity: 0%;
+        transform: translate(20vw, 0px);
+    }
+
+    to {
+        opacity: 100%;
+        transform: translate(0px, 0px);
+    }
+}
+
+@keyframes terminar {
+    from {
+        opacity: 100%;
+        transform: translate(0px, 0px);
+    }
+
+    to {
+        opacity: 0%;
+        transform: translate(20vw, 0px);
     }
 }
