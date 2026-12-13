@@ -16,7 +16,6 @@ btnTema.addEventListener("click", () => {
 topicos.forEach((topico) => {
     topico.addEventListener("click", (event) => {
         event.preventDefault();
-        event.stopPropagation();
 
         const seletor = topico.getAttribute("href");
         if (!seletor || !seletor.startsWith("#")) return;
