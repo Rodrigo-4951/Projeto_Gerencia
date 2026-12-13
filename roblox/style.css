@@ -91,7 +91,7 @@ body {
     border: 2px solid rgb(255, 255, 255);
 }
 
-.temaescuro #principal * {
+.temaescuro #principal *:not(.Certo, .Errado) {
     color: white
 }
 
@@ -227,12 +227,16 @@ form {
 
 .Alternativas {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 10px;
-    width: fit-content;
-    justify-content: center;
+    grid-template-columns: auto auto;
+    gap: 1px;
+    justify-content: space-between;
     align-items: center;
     place-items: center;
+}
+
+.Alternativas span {
+    justify-self: start;
+    text-align: start;
 }
 
 .Alternativas > input[type="radio"] {
