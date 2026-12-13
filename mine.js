@@ -61,7 +61,7 @@ lista.addEventListener("click", (event) => {
 
     if (btn.dataset.acao === "detalhes") {
 
-        const detalhes = cartao.querySelector(".detalhes");
+        const detalhes = cartao.querySelector(".detalhes-ocultos");
 
         detalhes.classList.toggle("oculto")
         cartao.classList.toggle("expandido");
