@@ -1,5 +1,8 @@
 body{
     background-color: #0A1428;
+    border: 6px solid #7E6339;
+    min-height: 100vh;
+    box-sizing: border-box;
 }
 
 header{
@@ -14,22 +17,35 @@ header{
 
 .bloco {
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     justify-content: space-between;
     gap: 40px;
     padding: 40px 60px;
     color: #F0E6D2;
 }
 
-.bloco:nth-child(even) {
-    flex-direction: row-reverse;
+.bloco h2 {
+    margin-top: 0;
 }
 
-.texto {
-    flex: 1;
+.bloco:nth-child(even) {
+    flex-direction: row-reverse;
 }
 
 .bloco img {
     width: 45%;
     height: auto;
+}
+
+.texto p {
+    color: #F0E6D2;         
+    line-height: 1.8;       
+    margin-bottom: 20px;    
+    letter-spacing: 0.5px;  
+    font-size: 18px;    
+    flex: 1;   
+}
+
+.bloco img {
+    border: 3px solid #C28F2C;
 }
