@@ -18,7 +18,7 @@ function aplicarFiltros() {
 
         const combinaNome = nome.includes(termo)
 
-        const combinaTema = area === "todos" || card.dataset.area === area;
+        const combinaTema = tema === "todos" || card.dataset.area === tema;
 
         const mostrar = combinaNome && combinaTema;
 
@@ -28,6 +28,10 @@ function aplicarFiltros() {
             visivel++
         }
     });
+    
+    const mensagem = document.querySelector("#mensagem");
+
+    mensagem.textContent = visivel === 0 ? "Nenhum tema encontrado." : `${visivel} tema(s) encontrados.`;
 }
 
 btnLimpar.addEventListener("click", () => {
@@ -37,8 +41,10 @@ btnLimpar.addEventListener("click", () => {
     sessionStorage.removeItem("termoBusca")
     sessionStorage.removeItem("filtroAtual");
     aplicarFiltros();
+
+
 })
 
 campoBusca.addEventListener("input", aplicarFiltros);
 
-filtroTema.addEventListener("change", aplicarFiltros);
+filtroArea.addEventListener("change", aplicarFiltros);

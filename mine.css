@@ -202,6 +202,10 @@ main {
     outline-offset: 3px;
 }
 
+.oculto {
+    display: none;
+}
+
 .detalhes-ocultos {
     margin-top: 15px;
     padding: 12px;
