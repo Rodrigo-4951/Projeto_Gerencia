@@ -1,6 +1,7 @@
 body {
     margin: 0;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
 }
 
 header {
@@ -191,4 +192,50 @@ footer #Referencias li {
 
 footer #Referencias li:hover {
     transform: translateY(-10px) scale(1.1);
+}
+
+@media (max-width: 650px) {
+    main {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #lateral {
+        overflow-y: none;
+        overflow-x: visible;
+        width: 100%;
+        height: min-content;
+        border-bottom: 2px solid rgb(41, 41, 41);
+    }
+
+    #principal {
+        margin: 5px;
+        padding: 2px;
+    }
+
+    #topicos {
+        flex-direction: row;
+        align-items: center;
+        justify-content: flex-start;
+        width: max-content;
+    }
+
+    #topicos > * {
+        flex-shrink: 0; 
+    }
+
+    footer {
+        flex-direction: column;
+    }
+
+    footer ul {
+        padding-left: 2px;
+        padding-right: 2px;
+    }
+
+    footer li {
+        padding-left: 2vw;
+        padding-right: 2vw;
+        font-size: 4vw;
+    }
 }
