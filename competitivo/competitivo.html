@@ -3,13 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="script.js" defer></script>
     <link rel="stylesheet" href="style.css">
     <title>Jogador Online</title>
 </head>
 <body>
     <header class="boas-vindas">
-        <h1>Boas vindas ao League of Legends, invocador!</h1>
-    </header>
+        <div class="header-esquerda">
+            <a href="../index.html" class="btn">← Voltar</a>
+        </div>
+
+    <h1>Boas vindas ao League of Legends invocador!</h1>
+
+    <div class="header-direita">
+        <button id="btn-tema" class="btn" type="button">Tema escuro</button>
+        <button id="btn-musica" class="btn" type="button">🔇 Música</button>
+    </div>
+</header>
+
+<audio id="musica" src="musica/[League_of_Legends] Challengers_Music_-_League_of_Legends.m4a" loop muted></audio>
 
     <section class="bloco">
     <div class="texto">

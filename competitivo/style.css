@@ -1,18 +1,50 @@
 body{
     background-color: #0A1428;
     border: 6px solid #7E6339;
+    color: #F0E6D2;
     min-height: 100vh;
     box-sizing: border-box;
 }
 
-header{
-  text-align: center;  
-  color: #F0E6D2;
-  height: 15vh;
-  align-items: center;
-  justify-content: center;
-  display: flex;
-  font-size: large;
+body.tema-claro {
+    background-color: #F0E6D2;
+    color: #0A1428;
+    border: 6px solid #7E6339;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+header.boas-vindas {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;  /* esquerda | título | direita */
+    align-items: center;
+    height: 15vh;
+    padding: 0 20px;
+}
+
+.header-esquerda {
+    justify-self: start;
+}
+
+.header-direita {
+    justify-self: end;
+    display: flex;
+    gap: 10px;
+}
+
+.btn {
+    padding: 8px 16px;
+    background: #2C3548; 
+    border-radius: 6px;
+    font-size: 16px;
+    text-decoration: none;
+    cursor: pointer;
+    color: #C28F2C;
+}
+
+.btn:hover {
+    background: rgb(73, 3, 138);
+    color: blue;
 }
 
 .bloco {
@@ -21,7 +53,6 @@ header{
     justify-content: space-between;
     gap: 40px;
     padding: 40px 60px;
-    color: #F0E6D2;
 }
 
 .bloco h2 {
@@ -35,17 +66,14 @@ header{
 .bloco img {
     width: 45%;
     height: auto;
+    border: 3px solid #C28F2C;
 }
 
-.texto p {
-    color: #F0E6D2;         
-    line-height: 1.8;       
+.texto p {         
+    line-height: 2.0;       
     margin-bottom: 20px;    
     letter-spacing: 0.5px;  
-    font-size: 18px;    
+    font-size: 22px;    
     flex: 1;   
 }
 
-.bloco img {
-    border: 3px solid #C28F2C;
-}
