@@ -48,3 +48,26 @@ btnLimpar.addEventListener("click", () => {
 campoBusca.addEventListener("input", aplicarFiltros);
 
 filtroArea.addEventListener("change", aplicarFiltros);
+
+lista.addEventListener("click", (event) => {
+    
+    const btn = event.target.closest("button");
+
+    if (!btn || btn.dataset.acao !== "detalhes") {
+        return;
+    }
+
+    const cartao = btn.closest(".card-tema");
+
+    if (btn.dataset.acao === "detalhes") {
+
+        const detalhes = cartao.querySelector(".detalhes");
+
+        detalhes.classList.toggle("oculto")
+        cartao.classList.toggle("expandido");
+
+        btn.textContent = detalhes.classList.contains("oculto")
+            ? "Ver detalhes"
+            : "Ocultar detalhes";
+    }
+})
