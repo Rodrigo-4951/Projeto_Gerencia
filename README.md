@@ -4,6 +4,12 @@ Projeto desenvolvido para a disciplina de **Gerência de Configuração e Mudan�
 
 O site reúne páginas sobre jogos competitivos, casuais e mistos, com foco em League of Legends, Minecraft e Roblox.
 
+## Acesso ao site
+
+O projeto está publicado no GitHub Pages e pode ser acessado pelo link:
+
+**[https://rodrigo-4951.github.io/Projeto_Gerencia/index.html](https://rodrigo-4951.github.io/Projeto_Gerencia/index.html)**
+
 ## Conteúdo
 
 - [Objetivo do projeto](#objetivo-do-projeto)
